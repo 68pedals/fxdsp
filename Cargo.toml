@@ -1,0 +1,20 @@
+[package]
+name = "fxdsp"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["68pedals"]
+description = "Digital signal processing algorithms for effects processors"
+license = "MIT"
+repository = "https://github.com/68pedals/fxdsp"
+documentation = "https://docs.rs/fxdsp"
+readme = "README.md"
+keywords = ["dsp", "audio", "effects", "signal-processing", "no-std", "embedded"]
+categories = ["multimedia", "no-std"]
+include = ["src/**/*", "README.md", "LICENSE"]
+
+[lib]
+name = "fxdsp"
+path = "src/lib.rs"
+
+[dependencies]
